@@ -1,0 +1,49 @@
+Xpath
+
+1. Absolute xpath /html/body/div/div/input  /rootTagName/targetNodeTagName
+2. Relative xpath //
+
+with attributes
+//tagname[@Attributename='Attributevalue'] 
+//input[@id='name']
+//input[@placeholder="Enter your name"]
+
+//input[@type="email"]
+
+absolute xpath
+/html/body/div[1]/div/div[2]/section/main/section/article[1]/aside/article/aside[2]/div/div/form/div[1]/input
+
+
+
+
+
+<html>
+  <body>
+    <div class="container">
+      <h1>Welcome</h1>
+      <div class="form">
+        <label>Email</label>
+        <input type="text" name="email">
+        <button id="login">Login</button>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+html
+ └─ body
+     └─ div.container
+         ├─ h1
+         └─ div.form
+             ├─ label
+             ├─ input[name=email]
+             └─ button#login
+
+
+
+with visible text
+
+//tagname[text()='textvalue']
+//button[text()='Register']
+
